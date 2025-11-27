@@ -1,0 +1,1028 @@
+/* ====================================
+   01_BASE.CSS (Resets and Variables)
+   ==================================== */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+:root {
+    /* Professional Color Palette */
+    --color-primary: #1A3E5C;    /* Deep Navy Blue (Authority/Professionalism) */
+    --color-secondary: #FFC300;  /* Vibrant Gold (Energy/Highlight/CTA) */
+    --color-text: #333333;
+    --color-light-bg: #F8F8F8;   /* Subtle background for sections */
+    --color-white: #FFFFFF;
+    
+    /* Typography */
+    --font-header: 'Playfair Display', serif;
+    --font-body: 'Montserrat', sans-serif;
+
+    /* Spacing */
+    --padding-section: 80px;
+    --max-width: 1200px;
+}
+
+body {
+    font-family: var(--font-body);
+    color: var(--color-text);
+    background-color: var(--color-white);
+    line-height: 1.6;
+}
+
+.container {
+    max-width: var(--max-width);
+    margin: 0 auto;
+    padding: 0 20px; /* Padding for mobile view */
+}
+
+/* TYPOGRAPHY */
+h1, h2, h3 {
+    font-family: var(--font-header);
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+h1 { font-size: 3rem; }
+h2 { font-size: 2.5rem; }
+h3 { font-size: 1.8rem; }
+.tagline { font-size: 1.3rem; margin-bottom: 30px; }
+.text-center { text-align: center; }
+
+a {
+    text-decoration: none;
+    color: var(--color-primary);
+    transition: color 0.3s;
+}
+
+/* ====================================
+   03_COMPONENTS.CSS (Buttons & Cards)
+   ==================================== */
+/* BUTTONS (CTAs) */
+.btn-primary, .btn-secondary {
+    padding: 12px 25px;
+    border-radius: 4px;
+    font-weight: 700;
+    text-transform: uppercase;
+    display: inline-block;
+    border: 2px solid transparent;
+    transition: background-color 0.3s, color 0.3s, border-color 0.3s;
+    cursor: pointer;
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.btn-primary:hover {
+    background-color: #123049; /* Slightly darker */
+}
+
+.btn-secondary {
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+    border-color: var(--color-secondary);
+}
+
+.btn-secondary:hover {
+    background-color: #FFC300; /* Slightly darker */
+    border-color: #FFC300;
+}
+
+.btn-large {
+    padding: 15px 30px;
+    font-size: 1.1rem;
+}
+
+/* CARD COMPONENTS (EVENTS SECTION) */
+.event-cards {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.card {
+    flex: 1;
+    min-width: 280px;
+    border: 1px solid #e0e0e0;
+    border-radius: 8px;
+    overflow: hidden;
+    text-align: left;
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px); 
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.1);
+}
+
+.card img {
+    width: 100%;
+    height: 200px; 
+    object-fit: cover;
+    display: block;
+}
+
+.card-body {
+    padding: 20px;
+}
+.read-more {
+    display: inline-block;
+    margin-top: 10px;
+    color: var(--color-secondary);
+    font-weight: 700;
+}
+
+/* PROCESS STEPS */
+.process-steps {
+    display: flex;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 40px;
+}
+.step {
+    flex: 1;
+    text-align: center;
+}
+.step-number {
+    display: inline-block;
+    width: 50px;
+    height: 50px;
+    line-height: 50px;
+    border-radius: 50%;
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+    font-size: 1.5rem;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+/* TESTIMONIAL */
+.testimonial {
+    max-width: 800px;
+    margin: 40px auto 0;
+    padding: 30px;
+    border-left: 5px solid var(--color-secondary);
+    background-color: var(--color-light-bg);
+    font-style: italic;
+}
+.testimonial p {
+    font-size: 1.1rem;
+    margin-bottom: 10px;
+}
+.testimonial footer {
+    text-align: right;
+    font-weight: 700;
+    color: var(--color-primary);
+}
+
+
+/* ====================================
+   02_LAYOUT.CSS (Header, Hero, Footer)
+   ==================================== */
+.section-padding {
+    padding: var(--padding-section) 0;
+}
+.section-light-bg {
+    background-color: var(--color-light-bg);
+}
+
+/* HEADER */
+#main-header {
+    background: var(--color-white);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08); 
+    position: sticky; /* Sticky header for professional feel */
+    top: 0;
+    z-index: 1000;
+}
+#main-header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+.main-nav ul { 
+    list-style: none; 
+    display: flex;
+    align-items: center; 
+} 
+.main-nav li { 
+    margin-left: 30px; 
+} 
+.main-nav li a { 
+    text-transform: uppercase; 
+    font-size: 0.9rem; 
+    font-weight: 700; 
+} 
+#main-nav-list { 
+    display: flex; 
+}
+ #main-nav-list.open { 
+    display: block; 
+} 
+
+/* HERO */
+.hero-section {
+    position: relative;
+    height: 70vh; /* Professional height for impact */
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    color: var(--color-white);
+    overflow: hidden;
+}
+
+.hero-bg-image {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: 0;
+}
+
+.hero-content {
+    position: relative;
+    z-index: 1;
+    max-width: 900px;
+    padding: 20px;
+    /* Add a subtle background to text for better readability on complex images */
+    background: rgba(0, 0, 0, 0.3); 
+    padding: 30px;
+    border-radius: 8px;
+}
+.hero-content h1 {
+    font-size: 4rem;
+}
+
+/* FOOTER */
+#main-footer {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    padding: 60px 0 20px 0;
+    font-size: 0.9rem;
+}
+
+.footer-grid {
+    display: grid;
+    grid-template-columns: 2fr 1fr 1fr;
+    gap: 40px;
+    padding-bottom: 40px;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+.footer-info h4, .footer-links h4 {
+    color: var(--color-secondary);
+    margin-bottom: 15px;
+    text-transform: uppercase;
+    font-size: 1rem;
+    font-family: var(--font-body);
+}
+
+.footer-links ul {
+    list-style: none;
+}
+.footer-links a {
+    color: var(--color-white);
+    padding: 5px 0;
+    display: block;
+}
+.footer-links a:hover {
+    color: var(--color-secondary);
+}
+
+.copyright {
+    padding-top: 20px;
+}
+
+
+/* ====================================
+   04_PAGES.CSS (Gallery Specific)
+   ==================================== */
+
+/* Gallery Grid Layout */
+.gallery-grid {
+    display: grid;
+    /* Professional grid layout with flexible sizing */
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+}
+
+/* Wide image for visual impact */
+.gallery-item.wide {
+    /* Spans two columns on larger screens */
+    grid-column: span 2;
+}
+
+/* Image styling */
+.gallery-item {
+    overflow: hidden;
+    border-radius: 8px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    background-color: var(--color-light-bg);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: auto;
+    display: block;
+    transition: transform 0.5s ease-in-out;
+    object-fit: cover;
+}
+
+/* Professional hover effect to draw attention to high-quality images */
+.gallery-item:hover img {
+    transform: scale(1.05);
+}
+
+figcaption {
+    padding: 15px 20px;
+    font-weight: 700;
+    font-size: 0.9rem;
+    color: var(--color-primary);
+    text-align: center;
+}
+
+/* ====================================
+   04_PAGES.CSS (Contact/Booking Specific)
+   ==================================== */
+
+.contact-grid {
+    display: grid;
+    /* Two-column layout: Form (larger) and Info (smaller) */
+    grid-template-columns: 3fr 2fr; 
+    gap: 40px;
+    align-items: flex-start; /* Aligns content to the top */
+}
+
+/* FORM STYLING */
+.professional-form {
+    background: var(--color-white);
+    padding: 30px;
+    border-radius: 8px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Subtle elevation */
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group-half {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.professional-form label {
+    display: block;
+    font-weight: 700;
+    margin-bottom: 8px;
+    color: var(--color-primary);
+    font-size: 0.95rem;
+}
+
+.professional-form input[type="text"],
+.professional-form input[type="email"],
+.professional-form input[type="tel"],
+.professional-form input[type="date"],
+.professional-form input[type="number"],
+.professional-form select,
+.professional-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-family: var(--font-body);
+    font-size: 1rem;
+    transition: border-color 0.3s;
+}
+
+.professional-form input:focus,
+.professional-form select:focus,
+.professional-form textarea:focus {
+    border-color: var(--color-secondary);
+    outline: none;
+    box-shadow: 0 0 0 2px rgba(255, 195, 0, 0.2); /* Subtle focus ring */
+}
+
+/* INFO COLUMN STYLING */
+.info-column {
+    padding: 20px;
+    background: var(--color-light-bg);
+    border-radius: 8px;
+}
+.contact-details h4 {
+    margin-top: 20px;
+    margin-bottom: 23px;
+    color: var(--color-primary);
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+}
+.contact-details p, .contact-details address {
+    margin-bottom: 15px;
+}
+.info-link {
+    color: var(--color-primary);
+    font-weight: 600;
+}
+.availability-note {
+    font-style: italic;
+    font-size: 0.9rem;
+    color: #666;
+}
+
+/* MAP EMBED */
+.map-embed {
+    margin-top: 30px;
+    border-radius: 8px;
+    overflow: hidden;
+}
+/* ====================================
+   04_PAGES.CSS (FAQ Specific)
+   ==================================== */
+
+.faq-accordion {
+    max-width: 900px;
+    margin: 0 auto;
+}
+
+.faq-category-title {
+    margin-top: 40px;
+    margin-bottom: 20px;
+    color: var(--color-secondary);
+    border-bottom: 2px solid var(--color-secondary);
+    padding-bottom: 5px;
+    font-family: var(--font-body); /* Use body font for cleaner category header */
+    font-size: 1.5rem;
+}
+
+.accordion-item {
+    border: 1px solid #ddd;
+    border-radius: 4px;
+    margin-bottom: 10px;
+    overflow: hidden;
+}
+
+.accordion-header {
+    width: 100%;
+    text-align: left;
+    padding: 18px 25px;
+    background-color: var(--color-light-bg);
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 1.1rem;
+    font-weight: 600;
+    border: none;
+    cursor: pointer;
+    transition: background-color 0.3s;
+    /* Basic style for the '+' or arrow icon (usually done with ::after in CSS) */
+    position: relative; 
+}
+
+.accordion-header:hover, .accordion-header[aria-expanded="true"] {
+    background-color: #eee;
+    color: var(--color-primary);
+}
+
+/* Style for when the accordion is active (visually indicates an open question) */
+.accordion-header[aria-expanded="true"]::after {
+    content: '-'; /* Example of how to show an indicator */
+}
+.accordion-header::after {
+    content: '+'; /* Example of how to show an indicator */
+    position: absolute;
+    right: 20px;
+    font-size: 1.2rem;
+    font-weight: 700;
+}
+
+
+.accordion-content {
+    padding: 20px 25px;
+    border-top: 1px solid #ddd;
+    /* In production, this would be hidden by default using CSS/JS */
+    display: block; 
+}
+
+.accordion-content ul {
+    list-style-type: disc;
+    padding-left: 20px;
+    margin-top: 10px;
+}
+/* ====================================
+   04_PAGES.CSS (Pricing Specific)
+   ==================================== */
+
+.pricing-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 40px;
+}
+
+.pricing-plan {
+    flex: 1;
+    max-width: 350px;
+    background: var(--color-white);
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    text-align: center;
+    overflow: hidden;
+    position: relative;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s;
+}
+
+.pricing-plan:hover {
+    transform: translateY(-5px);
+}
+
+.pricing-plan header {
+    padding: 30px 20px 20px;
+    background-color: var(--color-light-bg);
+    border-bottom: 2px solid var(--color-primary);
+}
+
+.pricing-plan h3 {
+    margin-bottom: 5px;
+    font-size: 1.5rem;
+    color: var(--color-primary);
+}
+
+.price {
+    font-size: 3rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    margin: 10px 0;
+}
+
+.price sup {
+    font-size: 1.5rem;
+    font-weight: 400;
+}
+.price span {
+    font-size: 1rem;
+    font-weight: 400;
+    color: #666;
+    display: block;
+}
+
+.pricing-plan .description {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 0;
+}
+
+/* Featured Plan Styling (The "Most Popular" one) */
+.pricing-plan.featured {
+    border-color: var(--color-secondary);
+    border-width: 2px;
+    box-shadow: 0 8px 25px rgba(255, 195, 0, 0.2);
+}
+.pricing-plan.featured header {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+    border-bottom-color: var(--color-secondary);
+}
+.pricing-plan.featured h3, .pricing-plan.featured .price {
+    color: var(--color-white);
+}
+.pricing-plan.featured .price span, .pricing-plan.featured .description {
+    color: #ccc;
+}
+.ribbon {
+    position: absolute;
+    top: 0;
+    right: 0;
+    padding: 5px 15px;
+    background-color: var(--color-secondary);
+    color: var(--color-primary);
+    font-weight: 700;
+    text-transform: uppercase;
+    font-size: 0.8rem;
+    clip-path: polygon(0 0, 100% 0, 100% 100%, 0 80%);
+}
+
+
+/* Features List */
+.pricing-plan .features {
+    list-style: none;
+    padding: 20px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 0.95rem;
+}
+
+.pricing-plan .features li {
+    padding: 10px 15px;
+    border-bottom: 1px solid #eee;
+    color: var(--color-text);
+}
+.pricing-plan .features li:last-child {
+    border-bottom: none;
+}
+
+.pricing-plan .features .unavailable {
+    text-decoration: line-through;
+    color: #aaa;
+}
+
+/* Button Positioning */
+.pricing-plan > .btn-primary, .pricing-plan > .btn-secondary {
+    display: block;
+    margin: 20px;
+    width: calc(100% - 40px);
+}
+
+.pricing-note {
+    margin-top: 40px;
+    padding: 20px;
+    background-color: var(--color-light-bg);
+    border-radius: 4px;
+    font-size: 0.9rem;
+}
+
+/* ====================================
+   04_PAGES.CSS (Legal/Policy Specific)
+   ==================================== */
+
+.legal-text-container {
+    max-width: 900px;
+    margin: 0 auto;
+    padding: 20px;
+    text-align: justify;
+}
+
+.legal-text-container h3 {
+    margin-top: 30px;
+    padding-bottom: 5px;
+    border-bottom: 1px solid #ddd;
+}
+
+.legal-text-container ul {
+    list-style-type: disc;
+    padding-left: 30px;
+    margin-bottom: 20px;
+}
+.legal-text-container li {
+    margin-bottom: 8px;
+}
+/* ====================================
+   04_PAGES.CSS (Services Specific)
+   ==================================== */
+
+.service-category-block {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 60px;
+    padding: 30px;
+    background-color: var(--color-light-bg);
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.05);
+}
+
+.service-category-block h3 {
+    font-size: 2rem;
+    color: var(--color-primary);
+    margin-bottom: 15px;
+}
+
+.service-category-block .service-text {
+    flex: 1;
+}
+
+.service-category-block .service-img {
+    flex-shrink: 0;
+    width: 45%;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 6px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* Reverse layout for alternating design */
+.service-category-block.reverse {
+    flex-direction: row-reverse;
+}
+
+/* Reusing the amenities list from the hall page, but styling for this context */
+.service-text .amenities-list {
+    margin: 20px 0 30px 0;
+}
+/* RESET dropdown so it doesn't inherit flex from parent */
+.main-nav .has-dropdown {
+    position: relative;
+}
+
+.main-nav .dropdown-menu {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    display: block;               /* <— IMPORTANT */
+    flex-direction: column !important;
+    background: #fff;
+    padding: 10px 0;
+    min-width: 220px;
+    border-radius: 6px;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+    z-index: 999;
+}
+
+/* Dropdown items arranged in a vertical list */
+.main-nav .dropdown-menu li {
+    display: block;
+    padding: 10px 10px;;
+    white-space: nowrap;
+}
+
+/* Hide dropdown by default */
+.main-nav .dropdown-menu {
+    display: none;
+}
+
+/* Show dropdown on hover */
+.main-nav .has-dropdown:hover .dropdown-menu {
+    display: block;
+}
+.main-nav .dropdown-menu {
+    background: #FFFFFF;
+    border: 2px solid var(--primary-color);
+}
+
+.main-nav .dropdown-menu li a:hover {
+    background: var(--secondary-color);
+    color: #FFC300;
+}
+
+/* ====================================
+   04_PAGES.CSS (Specific Event Layouts)
+   ==================================== */
+
+/* --- GENERAL EVENT PAGE LAYOUT (Used by Birthday, Corporate, etc.) --- */
+
+/* Defines the two-column structure for the image and features */
+.hall-details-layout {
+    display: grid;
+    /* Sets the image column (hall-image-column) smaller than the specs column */
+    grid-template-columns: 1.5fr 2.5fr; 
+    gap: 50px;
+    align-items: flex-start;
+}
+
+/* Styles for the main image block */
+.hall-image-column {
+    padding: 0;
+}
+.hall-main-img {
+    width: 100%;
+    height: auto;
+    border-radius: 8px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* --- Birthday Specific Features List --- */
+
+/* Styles the list that contains the specialized feature items (e.g., Cake Area, Parking) */
+.key-features-list {
+    list-style: none;
+    padding: 0;
+    margin-top: 20px;
+}
+
+.key-features-list li {
+    padding: 15px 0;
+    /* Separator line between features */
+    border-bottom: 1px dashed #ddd; 
+    font-size: 1.1rem;
+    line-height: 1.4;
+    color: var(--color-text);
+}
+
+/* Ensures the last item doesn't have a border */
+.key-features-list li:last-child {
+    border-bottom: none;
+}
+  /* Specific styles for the Thank You Page for visual impact */
+        .thank-you-content {
+            padding: 80px 20px;
+            max-width: 800px;
+            margin: 40px auto;
+            background-color: #f7f7f7;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            border-top: 5px solid var(--color-primary);
+        }
+        .thank-you-content h1 {
+            color: var(--color-primary);
+            font-size: 2.5rem;
+            margin-bottom: 0.5rem;
+        }
+        .thank-you-content .icon-check {
+            font-size: 4rem;
+            color: var(--color-secondary);
+            margin-bottom: 20px;
+            display: inline-block;
+            animation: bounce 1s ease-in-out;
+        }
+        .thank-you-content p {
+            font-size: 1.1rem;
+            line-height: 1.6;
+            margin-bottom: 20px;
+        }
+        .next-steps-list {
+            list-style: none;
+            padding: 0;
+            margin-top: 30px;
+        }
+        .next-steps-list li {
+            background: #fff;
+            padding: 15px;
+            margin-bottom: 10px;
+            border-left: 4px solid var(--color-secondary);
+            text-align: left;
+            border-radius: 6px;
+        }
+        @keyframes bounce {
+            0%, 20%, 50%, 80%, 100% {transform: translateY(0);}
+            40% {transform: translateY(-15px);}
+            60% {transform: translateY(-8px);}
+        }
+
+        /* Mobile Adjustments */
+        @media (max-width: 600px) {
+            .thank-you-content {
+                padding: 40px 15px;
+                margin: 20px auto;
+            }
+            .thank-you-content h1 {
+                font-size: 2rem;
+            }
+        }
+/* Hide hamburger on desktop */
+#menuToggle {
+    display: none;
+}
+/* -----------------------------------
+   MOBILE MENU (Hidden on Desktop)
+----------------------------------- */
+
+/* Hide hamburger on desktop */
+#menuToggle {
+    display: none;
+}
+
+/* MOBILE + TABLET MENU */
+@media (max-width: 992px) {
+    /* Show hamburger */
+    #menuToggle {
+        display: block;
+        background: none;
+        border: none;
+        cursor: pointer;
+        z-index: 2001;
+    }
+
+    #menuToggle span {
+        display: block;
+        width: 28px;
+        height: 3px;
+        background: #000;
+        margin: 6px 0;
+        transition: 0.4s;
+    }
+
+    /* NAVIGATION PANEL */
+    .main-nav {
+        position: fixed;
+        top: 0;
+        right: -260px;      /* HIDDEN */
+        width: 260px;
+        height: 100vh;
+        background: #fff;
+        box-shadow: -2px 0 6px rgba(0,0,0,0.15);
+        padding-top: 70px;
+        transition: right 0.3s ease-in-out;
+        z-index: 2000;
+        display: block !important;
+    }
+
+    .main-nav.open {
+        right: 0;          /* SLIDE IN */
+    }
+
+    .main-nav ul {
+        display: block;
+        padding-left: 0;
+    }
+
+    .main-nav li {
+        margin: 20px 0;
+        padding-left: 20px;
+    }
+
+    /* OVERLAY */
+    #menuOverlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100vh;
+        background: rgba(0,0,0,0.5);
+        display: none;
+        z-index: 1500;
+    }
+
+    #menuOverlay.show {
+        display: block;
+    }
+
+    /* Dropdown inside mobile */
+    .dropdown-menu {
+        position: relative;
+        background: #f9f9f9;
+        box-shadow: none;
+        padding-left: 20px;
+    }
+
+    .has-dropdown:hover .dropdown-menu {
+        display: block;
+    }
+}
+#main-header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  z-index: 9999;
+}
+body {
+  padding-top: 70px; /* adjust to match your header height */
+}
+/* Desktop: hide mobile elements */
+@media (min-width: 1281px) {
+  .mobile-menu-brand,
+  .mobile-menu-items,
+  .mobile-contact-table {
+    display: none !important;
+  }
+}
+/* FLOATING SOCIAL BOX (always visible on all pages) */
+.floating-social-box {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    z-index: 9999;
+}
+
+/* ICON BOX STYLE */
+.floating-social-box .social {
+    width: 60px;
+    height: 60px;
+    background: #ffffff;
+    border-radius: 18px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 0 6px 22px rgba(0,0,0,0.25);
+    animation: pulse 2s infinite ease-in-out;
+    transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+/* ICON IMAGES */
+.floating-social-box .social img {
+    width: 32px;
+    height: 32px;
+}
+
+/* 💚 WhatsApp Green Box */
+.floating-social-box .wa {
+    background: #25D366;
+}
+
+/* 🔵 Phone Blue Box */
+.floating-social-box .ph {
+    background: #2e7dff;
+}
+
+/* Hover/Touch Effect */
+.floating-social-box .social:hover,
+.floating-social-box .social:active {
+    transform: scale(1.18);
+    box-shadow: 0 0 22px rgba(0,0,0,0.45);
+}
+
+/* Pulse Animation */
+@keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.10); }
+    100% { transform: scale(1); }
+}

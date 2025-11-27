@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pricing & Packages | Hall Rental Rates - [Your Hall Name]</title>
+
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    
+    <link rel="stylesheet" href="../assets/css/style.css">
+    
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <header id="main-header" role="banner">
+        <div class="container">
+            <a href="../index.html" class="logo">Your Hall Name</a>
+            <nav class="main-nav" role="navigation" aria-label="Pricing Navigation">
+                <ul>
+                    <li><a href="../index.html">Home</a></li>
+                    <li><a href="services.html">Our Services</a></li>
+                    <li><a href="packages.html">Pricing & Packages</a></li>
+                    <li><a href="gallery.html">Gallery</a></li>
+                    <li><a href="contact.html" class="btn-primary">Check Availability</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main role="main">
+        
+        <section id="pricing-hero" class="section-padding section-light-bg">
+            <div class="container text-center">
+                <h2>Simple, Transparent Venue Rental Packages</h2>
+                <p class="tagline">Choose the package that best fits your event size and duration. All rates are inclusive of basic amenities.</p>
+            </div>
+        </section>
+
+        <section id="pricing-table" class="section-padding">
+            <div class="container">
+                <div class="pricing-grid">
+                    
+                    <div class="pricing-plan">
+                        <header>
+                            <h3>The Essential (Hourly)</h3>
+                            <p class="price"><sup>$</sup>150<span>/hr</span></p>
+                            <p class="description">Best for small meetings or quick photo/video shoots. Minimum 3 hours.</p>
+                        </header>
+                        <ul class="features">
+                            <li>Basic Hall Rental (Up to 50 Guests)</li>
+                            <li>High-Speed Wi-Fi Access</li>
+                            <li>Standard Furniture Setup</li>
+                            <li class="unavailable">Built-in Sound System Use</li>
+                            <li class="unavailable">Customizable Lighting</li>
+                            <li class="unavailable">Kitchenette Access</li>
+                        </ul>
+                        <a href="contact.html?package=essential" class="btn-secondary">Book Essential</a>
+                    </div>
+
+                    <div class="pricing-plan featured">
+                        <span class="ribbon">Most Popular</span>
+                        <header>
+                            <h3>The Celebration (Half-Day)</h3>
+                            <p class="price"><sup>$</sup>800<span>/4hrs</span></p>
+                            <p class="description">Perfect for birthdays, baby showers, and mid-sized social events.</p>
+                        </header>
+                        <ul class="features">
+                            <li>Basic Hall Rental (Up to 90 Guests)</li>
+                            <li>High-Speed Wi-Fi Access</li>
+                            <li>Standard Furniture Setup</li>
+                            <li>Built-in Sound System Use</li>
+                            <li>Customizable Lighting</li>
+                            <li class="unavailable">Kitchenette Access</li>
+                        </ul>
+                        <a href="contact.html?package=celebration" class="btn-primary">Book Celebration</a>
+                    </div>
+
+                    <div class="pricing-plan">
+                        <header>
+                            <h3>The Premium (Full-Day)</h3>
+                            <p class="price"><sup>$</sup>1400<span>/8hrs</span></p>
+                            <p class="description">The ideal choice for weddings, corporate training, or large events.</p>
+                        </header>
+                        <ul class="features">
+                            <li>Basic Hall Rental (Up to 150 Guests)</li>
+                            <li>High-Speed Wi-Fi Access</li>
+                            <li>Standard Furniture Setup</li>
+                            <li>Built-in Sound System Use</li>
+                            <li>Customizable Lighting</li>
+                            <li>Kitchenette Access</li>
+                        </ul>
+                        <a href="contact.html?package=premium" class="btn-secondary">Book Premium</a>
+                    </div>
+                    
+                </div>
+                
+                <div class="pricing-note text-center">
+                    <p>* All prices are subject to 18% local tax. A refundable security deposit of $200 is required for all packages.</p>
+                    <p>Looking for a custom quote for catering or decorations? <a href="contact.html">Contact us directly</a>.</p>
+                </div>
+                
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="main-footer" role="contentinfo">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <h4>[Your Hall Name]</h4>
+                <p>The premier venue for private celebrations in [Your City].</p>
+                <p>Email: <a href="mailto:info@yourhallname.com">info@yourhallname.com</a></p>
+                <p>Phone: <a href="tel:+15551234567">(555) 123-4567</a></p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="halls.html">Our Halls</a></li>
+                    <li><a href="packages.html">Packages</a></li>
+                    <li><a href="faq.html">FAQ</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                    <li><a href="terms.html">Terms & Conditions</a></li>
+                    <li><a href="refund.html">Refund Policy</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright text-center">
+            &copy; <span id="year-pricing"></span> Your Hall Name. All Rights Reserved.
+        </div>
+    </footer>
+
+    <script>
+        document.getElementById('year-pricing').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

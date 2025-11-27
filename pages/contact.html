@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact & Booking | Secure Your Date - [Your Hall Name]</title>
+    
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+</head>
+<body>
+
+    <header id="main-header" role="banner">
+        <div class="container">
+            <a href="../index.html" class="logo">Your Hall Name</a>
+           <!-- HAMBURGER BUTTON -->
+       <button id="menuToggle" class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+        <a href="../pages/contact.html" class="mobile-book-btn">Book Now</a>
+
+        <!-- OVERLAY BACKGROUND -->
+        <div id="menuOverlay"></div>
+
+        <!-- NAVIGATION -->
+        <nav class="main-nav" id="main-nav-list" role="navigation">
+            <div class="mobile-menu-brand">
+               <img src="../assets/img/logo.png" alt="Hall Logo">
+               <span class="hall-name">Your Hall Name</span>
+            </div>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../pages/party hall.html">Party Hall</a></li>
+
+                <li class="has-dropdown">
+                    <a href="#">Our Services <i class="fa fa-angle-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="../pages/events/corporate.html">Corporate</a></li>
+                        <li><a href="../pages/events/anniversary.html">Anniversary</a></li>
+                        <li><a href="../pages/events/baby-shower.html">Baby Shower</a></li>
+                        <li><a href="../pages/events/farewell.html">Farewell</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="../pages/gallery.html">Gallery</a></li>
+                <div class="mobile-contact-list">
+    <div class="info-item">
+        <span class="icon">📍</span>
+        <span class="text">123 Example Road, City</span>
+    </div>
+
+    <div class="info-item">
+        <span class="icon">📞</span>
+        <a href="tel:+11234567890" class="text">+1 123-456-7890</a>
+    </div>
+
+    <div class="info-item">
+        <span class="icon">✉️</span>
+        <a href="mailto:info@example.com" class="text">info@example.com</a>
+    </div>
+</div>
+
+                <li class="mobile-hide">
+                  <a href="../pages/contact.html" class="btn-primary">Check Availability</a>
+                </li>
+                </ul>
+                <!-- ⭐ SEPARATE SOCIAL ICON BOX (ONLY ON MOBILE) ⭐ -->
+    <div class="mobile-social-icons mobile-only">
+        <a href="https://facebook.com/yourpage" target="_blank">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://instagram.com/yourpage" target="_blank">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+    <div class="mobile-social-bar mobile-only">
+    <a href="https://facebook.com/yourpage" target="_blank" class="social fb">
+        <i class="fab fa-facebook-f"></i>
+    </a>
+    <a href="https://instagram.com/yourpage" target="_blank" class="social ig">
+        <i class="fab fa-instagram"></i>
+    </a>
+</div>
+    <!-- END SOCIAL ICONS -->
+            </nav>
+        </div>
+    </header>
+
+    <main role="main">
+        
+        <section id="contact-hero" class="section-padding section-light-bg">
+            <div class="container text-center">
+                <h2>Secure Your Preferred Date Now</h2>
+                <p class="tagline">Fill out the form below to check hall availability and receive a personalized quote within 24 hours.</p>
+            </div>
+        </section>
+
+        <section id="booking-form" class="section-padding">
+            <div class="container contact-grid">
+                
+                <div class="form-column">
+                    <h3>Quick Booking Inquiry</h3>
+                    <form action='https://script.google.com/macros/s/AKfycbwcYiTJJq4cquosIK6RCShIca5UECIbw5tiqug82jP8p5N4JVgTqzvQ22yk5nG5Ts_Ggw/exec'
+                          method="POST" 
+                          class="professional-form" 
+                          id="contact-form"
+                          target="_blank"> <input type="hidden" name="source_event_page" id="source-page" value="General Inquiry">       
+                        <div class="form-group">
+                            <label for="name">Full Name *</label>
+                            <input type="text" id="name" name="full_name" required aria-required="true" placeholder="Your Name">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="email">Email Address *</label>
+                            <input type="email" id="email" name="email_address" required aria-required="true" placeholder="example@email.com">
+                        </div>
+
+                        <div class="form-group">
+                            <label for="phone">Phone Number</label>
+                            <input type="tel" id="phone" name="phone_number" placeholder="(555) 555-1234">
+                        </div>
+
+                        <div class="form-group-half">
+                            <div class="form-group">
+                                <label for="date">Event Date *</label>
+                                <input type="date" id="date" name="event_date" required aria-required="true">
+                            </div>
+
+                            <div class="form-group">
+                                <label for="guests">Approx. Guests *</label>
+                                <input type="number" id="guests" name="guest_count" min="10" required aria-required="true" placeholder="50">
+                            </div>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="type">Type of Event *</label>
+                            <select id="type" name="event_type" required aria-required="true">
+                                <option value="" disabled selected>Select an Event Type</option>
+                                <option value="Birthday">Birthday Party</option>
+                                <option value="Corporate">Corporate Event/Meeting</option>
+                                <option value="Wedding">Intimate Wedding/Reception</option>
+                                <option value="Other">Other Celebration</option>
+                            </select>
+                        </div>
+
+                        <div class="form-group">
+                            <label for="details">Additional Details</label>
+                            <textarea id="details" name="details" rows="5" placeholder="Tell us about your catering, decoration, or special requirements."></textarea>
+                        </div>
+                        
+                        <button type="submit" class="btn-primary btn-large">Submit Inquiry & Check Date</button>
+                    </form>
+                </div>
+
+                <div class="info-column">
+                    <h3>Contact & Location</h3>
+                    <div class="contact-details">
+                        <h4>Call Us Directly</h4>
+                        <p><a href="tel:+15551234567" class="info-link">(555) 123-4567</a></p>
+                        
+                        <h4>Email Us</h4>
+                        <p><a href="mailto:booking@yourhallname.com" class="info-link">booking@yourhallname.com</a></p>
+                        
+                        <h4>Our Location</h4>
+                        <address>
+                            204, Rajiv Gandhi Salai,<br>
+                            Sholinganallur,<br>
+                            Chennai, Tamil Nadu 600119.
+                        </address>
+                        
+                        <p class="availability-note">Office Hours: Mon - Sat, 9:00 AM - 6:00 PM</p>
+                    </div>
+
+                    <div class="map-embed">
+                        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3519.7052117022026!2d80.22704569999999!3d12.8819254!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3a525b00216aaa2b%3A0x88d5c92027f586f7!2sTopaz%20Market%20and%20Food%20street!5e1!3m2!1sen!2sin!4v1763795485559!5m2!1sen!2sin" width="100%" height="350" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact-faq" class="section-padding section-light-bg">
+            <div class="container text-center">
+                <h2>Have Immediate Questions?</h2>
+                <p>Visit our comprehensive FAQ page or check out the answers to our most common questions below:</p>
+                <div class="faq-snippet">
+                    <p><strong>Q: What is the maximum capacity of the hall?</strong></p>
+                    <p>A: Our main hall accommodates up to 150 guests for a standing reception and 90 for seated dining.</p>
+                    <p><strong>Q: Can we bring our own catering?</strong></p>
+                    <p>A: Yes! We allow external licensed caterers, or you can choose from our preferred vendor list.</p>
+                </div>
+                <a href="../pages/faq.html" class="btn-secondary">View Full FAQ Page</a>
+            </div>
+        </section>
+
+    </main>
+
+    <footer id="main-footer" role="contentinfo">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <h4>[Your Hall Name]</h4>
+                <p>The premier venue for private celebrations in [Your City].</p>
+                <p>Email: <a href="mailto:info@yourhallname.com">info@yourhallname.com</a></p>
+                <p>Phone: <a href="tel:+15551234567">(555) 123-4567</a></p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>   
+                    <li><a href="../pages/faq.html">FAQ</a></li>
+                     <li><a href="../pages/privacy.html">Privacy Policy</a></li>
+                    <li><a href="../pages/terms.html">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Follow</h4>
+                <ul class="footer-social">
+                    <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="#"><i class="fab fa-instagram"></i></a></li>  
+                </ul>
+            </div>
+        </div>
+        <div class="copyright text-center">
+            &copy; <span id="year-contact"></span> Your Hall Name. All Rights Reserved.
+        </div>
+    </footer>
+    <div class="floating-social-box">
+    <a href="https://wa.me/917358685880" target="_blank" class="social wa">
+        <img src="../assets/img/gallery/whatsapp.png" alt="WhatsApp">
+    </a>
+
+    <a href="tel:+918680953573" class="social ph">
+        <img src="../assets/img/gallery/phone.png" alt="Call">
+    </a>
+</div>
+<script src="../assets/js/script.js"></script>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/contact.js"></script>
+    <script>
+        document.getElementById('year-contact').textContent = new Date().getFullYear();
+    </script>
+</body>
+</html>

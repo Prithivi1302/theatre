@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Thank You - Inquiry Received | [Your Hall Name], Chennai</title>
+    
+    <!-- Path to CSS is "../" because this file is in the "pages" folder -->
+    <link rel="stylesheet" href="../assets/css/style.css">
+    <link rel="stylesheet" href="../assets/css/responsive.css">
+    <!-- Font Awesome and Custom Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:wght@700&display=swap" rel="stylesheet">
+
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Thank you for your inquiry! Your event request has been successfully submitted to [Your Hall Name] in Chennai. We will contact you shortly.">
+    <meta name="robots" content="noindex, follow"> <!-- Crucial: Prevents search engines from indexing the thank you page -->
+
+
+</head>
+<body>
+
+    <!-- 1. HEADER (Reusable Component) -->
+    <header id="main-header" role="banner">
+        <div class="container">
+            <!-- Path to homepage is "../" -->
+            <a href="../index.html" class="logo">Your Hall Name</a>
+            <!-- HAMBURGER BUTTON -->
+       <button id="menuToggle" class="hamburger">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
+
+        <!-- OVERLAY BACKGROUND -->
+        <div id="menuOverlay"></div>
+
+        <!-- NAVIGATION -->
+        <nav class="main-nav" id="main-nav-list" role="navigation">
+            <div class="mobile-menu-brand">
+               <img src="../assets/img/logo.png" alt="Hall Logo">
+               <span class="hall-name">Your Hall Name</span>
+            </div>
+            <ul>
+                <li><a href="../index.html">Home</a></li>
+                <li><a href="../pages/party hall.html">Party Hall</a></li>
+
+                <li class="has-dropdown">
+                    <a href="#">Our Services <i class="fa fa-angle-down"></i></a>
+                    <ul class="dropdown-menu">
+                        <li><a href="../pages/events/birthday.html">Birthday</a></li>
+                        <li><a href="../pages/events/corporate.html">Corporate</a></li>
+                        <li><a href="../pages/events/anniversary.html">Anniversary</a></li>
+                        <li><a href="../pages/events/baby-shower.html">Baby Shower</a></li>
+                        <li><a href="../pages/events/farewell.html">Farewell</a></li>
+                    </ul>
+                </li>
+
+                <li><a href="../pages/gallery.html">Gallery</a></li>
+                <div class="mobile-contact-list">
+    <div class="info-item">
+        <span class="icon">📍</span>
+        <span class="text">123 Example Road, City</span>
+    </div>
+
+    <div class="info-item">
+        <span class="icon">📞</span>
+        <a href="tel:+11234567890" class="text">+1 123-456-7890</a>
+    </div>
+
+    <div class="info-item">
+        <span class="icon">✉️</span>
+        <a href="mailto:info@example.com" class="text">info@example.com</a>
+    </div>
+</div>
+            </ul>
+            <!-- ⭐ SEPARATE SOCIAL ICON BOX (ONLY ON MOBILE) ⭐ -->
+    <div class="mobile-social-icons mobile-only">
+        <a href="https://facebook.com/yourpage" target="_blank">
+            <i class="fab fa-facebook-f"></i>
+        </a>
+        <a href="https://instagram.com/yourpage" target="_blank">
+            <i class="fab fa-instagram"></i>
+        </a>
+    </div>
+    <div class="mobile-social-bar mobile-only">
+    <a href="https://facebook.com/yourpage" target="_blank" class="social fb">
+        <i class="fab fa-facebook-f"></i>
+    </a>
+    <a href="https://instagram.com/yourpage" target="_blank" class="social ig">
+        <i class="fab fa-instagram"></i>
+    </a>
+</div>
+    <!-- END SOCIAL ICONS -->
+            </nav>
+        </div>
+    </header>
+    
+    <!-- 2. MAIN CONTENT - THANK YOU MESSAGE -->
+    <main role="main">
+        <section id="thank-you" class="section-padding">
+            <div class="container">
+                <div class="thank-you-content">
+                    <i class="fa fa-check-circle icon-check"></i>
+                    <h1>Thank You for Your Inquiry!</h1>
+                    
+                    <p class="lead">Your request has been successfully submitted to our Event Coordination Team.</p>
+
+                    <p>We understand that planning a special event requires speed and attention to detail. Our team has already received your requested date and event details.</p>
+                    
+                    <h3>What Happens Next?</h3>
+                    <ul class="next-steps-list">
+                        <li>
+                            <i class="fa fa-envelope-open-text"></i>
+                            <strong>Email Confirmation:</strong> You should receive an immediate automated confirmation email from us. Please check your spam folder if you do not see it within 5 minutes.
+                        </li>
+                        <li>
+                            <i class="fa fa-phone-volume"></i>
+                            <strong>Personalized Follow-Up:</strong> A dedicated Event Coordinator will review your details and personally contact you by email or phone within **4-6 hours** (during business hours) to discuss availability, pricing, and next steps.
+                        </li>
+                    </ul>
+
+                    <p class="mt-5">In the meantime, feel free to:</p>
+                    <a href="../pages/gallery.html" class="btn-secondary mr-3">View Our Gallery</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 3. FOOTER (Reusable Component) -->
+    <footer id="main-footer" role="contentinfo">
+        <div class="container">
+        <footer id="main-footer" role="contentinfo">
+        <div class="container footer-grid">
+            <div class="footer-info">
+                <h4>[Your Hall Name]</h4>
+                <p>The premier venue for private celebrations in [Your City].</p>
+                <p>Email: <a href="mailto:info@yourhallname.com">info@yourhallname.com</a></p>
+                <p>Phone: <a href="tel:+15551234567">(555) 123-4567</a></p>
+            </div>
+            <div class="footer-links">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="../pages/faq.html">FAQ</a></li>
+                    <li><a href="../pages/privacy.html">Privacy Policy</a></li>
+                    <li><a href="../pages/terms.html">Terms & Conditions</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Follow</h4>
+                <ul class="footer-social">
+                    <li><a href="#"><i class="fab fa-facebook-f"></i></a></li>
+                    <li><a href="#"><i class="fab fa-instagram"></i></a></li>  
+                </ul>
+            </div>
+        </div>
+        <div class="copyright text-center">
+            &copy; <span id="year"></span> Your Hall Name. All Rights Reserved.
+        </div>
+    </footer>
+    <div class="floating-social-box">
+    <a href="https://wa.me/917358685880" target="_blank" class="social wa">
+        <img src="../assets/img/gallery/whatsapp.png" alt="WhatsApp">
+    </a>
+
+    <a href="tel:+918680953573" class="social ph">
+        <img src="../assets/img/gallery/phone.png" alt="Call">
+    </a>
+</div>
+    <!-- Path to JavaScript is "../" -->
+    <script src="../assets/js/script.js"></script>
+    <script src="../assets/js/main.js"></script>
+    <script src="../assets/js/contact.js"></script>
+</body>
+</html>
